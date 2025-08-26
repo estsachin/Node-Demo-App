@@ -12,7 +12,6 @@ app.use(express.json());
 connectDB();
 
 // Routes
-// app.get("/", (_req, res) => res.send("API is up"));
 app.use("/", routes);
 
 const port = process.env.PORT || 3004;
